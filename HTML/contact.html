@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tell Shree Decoration about your upcoming celebration and start planning your event decor.">
+    <title>Contact & Bookings | Shree Decoration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+    <a class="logo" href="../index.html" aria-label="Shree Decoration home">Shree Decoration<span>EVENT DESIGN & DECOR</span></a>
+    <nav id="navbar" aria-label="Main navigation">
+        <a href="../index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="packages.html">Packages</a><a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-label="Open navigation menu" aria-controls="navbar" aria-expanded="false" onclick="toggleMenu()">☰</button>
+</header>
+<main>
+    <section class="page-hero contact-banner">
+        <div><p class="eyebrow">LET'S MAKE A PLAN</p><h1>Tell us what<br>you're celebrating.</h1><p>Share a few details and we'll help you take the next step.</p></div>
+    </section>
+    <section class="contact-page content-wrap">
+        <div class="contact-intro"><p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p><h2>Every great event starts with a conversation.</h2><p>Whether you have every detail planned or just a feeling you want to bring to life, tell us a little about it. We'll be in touch to talk through the possibilities.</p><div class="contact-promise"><span>01</span><p><strong>Share the idea.</strong><br>Tell us what you're celebrating and when.</p></div><div class="contact-promise"><span>02</span><p><strong>We'll connect.</strong><br>We'll follow up to learn more about your plans.</p></div></div>
+        <form class="booking-form" id="bookingForm">
+            <p class="eyebrow form-eyebrow">YOUR CELEBRATION</p>
+            <label for="name">Your name</label><input type="text" id="name" name="name" placeholder="e.g. Aanya Sharma" autocomplete="name" required>
+            <label for="email">Email address</label><input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <label for="phone">Phone number</label><input type="tel" id="phone" name="phone" placeholder="10-digit number" pattern="[0-9]{10}" autocomplete="tel" required>
+            <label for="event">What are you celebrating?</label><select id="event" name="event" required><option value="">Choose an event</option><option>Wedding</option><option>Birthday</option><option>Engagement</option><option>Anniversary</option><option>Private celebration</option><option>Other</option></select>
+            <label for="date">Event date</label><input type="date" id="date" name="date" required>
+            <label for="message">A little about your plans <span>(optional)</span></label><textarea id="message" name="message" placeholder="Venue, ideas, guest count or anything else you'd like us to know"></textarea>
+            <button type="submit" class="btn">Send an enquiry <span aria-hidden="true">→</span></button>
+            <p class="form-note">Your details help us prepare for a personal conversation about your event.</p>
+        </form>
+    </section>
+</main>
+<footer class="site-footer"><div><a class="footer-brand" href="../index.html">Shree Decoration</a><p>Thoughtful details. Unforgettable moments.</p></div><div class="footer-links"><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="packages.html">Packages</a></div><p class="copyright">© 2026 Shree Decoration. All rights reserved.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
